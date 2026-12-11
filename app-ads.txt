@@ -9,8 +9,8 @@
 #
 # Fields: <ad system domain>, <publisher account id>, <relationship>, <certification authority id>
 
-# Meta / Facebook Audience Network - via Voodoo.
-# The line Voodoo asks for: the BingWa Bit Facebook Business Manager ID
+# Meta / Facebook Audience Network.
+# The BingWa Bit Facebook Business Manager ID
 # ("Identificador del portfolio comercial"). It covers every game of the studio.
 facebook.com, 2303560710216098, RESELLER, c3e20eee3f780d68
 
@@ -32,12 +32,3 @@ facebook.com, 1055006420909178, RESELLER, c3e20eee3f780d68
 
 # Five Star Getaway: the second field is its Facebook App ID.
 facebook.com, 2016392672404957, RESELLER, c3e20eee3f780d68
-
-# Swarm Bees: the second field is its Facebook App ID.
-facebook.com, 1138562288512018, RESELLER, c3e20eee3f780d68
-
-# Zombie Parade: the second field is its Facebook App ID.
-facebook.com, 1344028071085543, RESELLER, c3e20eee3f780d68
-
-# Carpet Cleaner: the second field is its Facebook App ID.
-facebook.com, 1615031343172684, RESELLER, c3e20eee3f780d68
