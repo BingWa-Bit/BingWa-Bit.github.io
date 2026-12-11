@@ -32,3 +32,21 @@ facebook.com, 1055006420909178, RESELLER, c3e20eee3f780d68
 
 # Five Star Getaway: the second field is its Facebook App ID.
 facebook.com, 2016392672404957, RESELLER, c3e20eee3f780d68
+
+# Swarm Bees: the second field is its Facebook App ID.
+facebook.com, 1138562288512018, RESELLER, c3e20eee3f780d68
+
+# Zombie Parade: the second field is its Facebook App ID.
+facebook.com, 1344028071085543, RESELLER, c3e20eee3f780d68
+
+# Carpet Cleaner: the second field is its Facebook App ID.
+facebook.com, 1615031343172684, RESELLER, c3e20eee3f780d68
+
+# Smash & Pour: the second field is its Facebook App ID.
+facebook.com, 2742729766149302, RESELLER, c3e20eee3f780d68
+
+# Animal Out!: the second field is its Facebook App ID.
+facebook.com, 1148295687905903, RESELLER, c3e20eee3f780d68
+
+# Google AdMob (Animal Out! 1.6 and earlier still show AdMob ads).
+google.com, pub-6515496681831067, DIRECT, f08c47fec0942fa0
